@@ -8,3 +8,12 @@ if __name__ == "__main__":
 
 def multiply(a, b):
     return a * b
+
+
+def subtract(a, b):
+    return a - b
+
+
+
+
+
